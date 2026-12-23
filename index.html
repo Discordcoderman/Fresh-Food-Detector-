@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fresh Food Detector</title>
+  <meta name="description" content="Choose fresh food or spoiled food and see the result." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='24' fill='%23ff6a1a'/%3E%3Ctext x='25' y='35' font-family='Georgia,serif' font-size='34' font-style='italic' font-weight='700' text-anchor='middle' fill='%23fff'%3EF%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <a class="logo" href="#" aria-label="Fresh Food Detector home">
+      <svg class="logo-icon" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="24" fill="#ff6a1a" />
+        <text x="25" y="36" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="35" font-style="italic" font-weight="700" fill="#ffffff">F</text>
+      </svg>
+      <span>Fresh Food Detector</span>
+    </a>
+  </header>
+
+  <main>
+    <h1>Fresh or Spoiled?</h1>
+    <p class="intro">Click one of the buttons below to see what happens to the food.</p>
+
+    <div class="buttons">
+      <button class="food-btn" id="fresh-btn" type="button" aria-pressed="false">
+        <span class="btn-icon">
+          <!-- Tomato -->
+          <svg viewBox="0 0 80 80" aria-hidden="true">
+            <path d="M40 20c-4-7-13-10-19-8 2 5 7 9 13 10-9 1-19 8-21 20-3 16 8 28 27 28s30-12 27-28c-2-12-12-19-21-20 6-1 11-5 13-10-6-2-15 1-19 8Z" fill="#ff6a1a" stroke="#2b1a0f" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M40 20c1 5 1 9 0 13" fill="none" stroke="#2b1a0f" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M37 17c-7 1-12 5-14 10 7 1 13-2 16-7M43 17c7 1 12 5 14 10-7 1-13-2-16-7" fill="#a9c46c" stroke="#2b1a0f" stroke-width="3.5" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span>Fresh Food</span>
+      </button>
+
+      <button class="food-btn" id="spoiled-btn" type="button" aria-pressed="false">
+        <span class="btn-icon">
+          <!-- Momo container -->
+          <svg viewBox="0 0 80 80" aria-hidden="true">
+            <path d="M12 27h56l-6 39H18L12 27Z" fill="#e8e4de" stroke="#2b1a0f" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M12 27 8 20h64l-4 7H12Z" fill="#f6f3ee" stroke="#2b1a0f" stroke-width="3.5" stroke-linejoin="round"/>
+            <path d="M20 34h40l-4 27H24l-4-27Z" fill="#d6d0c7" stroke="#2b1a0f" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M23 38c2-7 11-10 16-5 4-5 13-2 15 5 2 7-4 13-10 12-3 3-8 3-11 0-6 1-12-5-10-12Z" fill="#f3e4bc" stroke="#2b1a0f" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M29 42c1 4 4 6 8 6M49 39c1 4-1 8-4 10" fill="none" stroke="#2b1a0f" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M53 14c3-3 6-3 8 0M58 22c3-1 5 0 6 3" fill="none" stroke="#ff6a1a" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>Spoiled Food</span>
+      </button>
+    </div>
+
+    <section class="result" id="result" aria-live="polite">
+      <div class="result-picture" id="picture" aria-hidden="true">
+        <svg viewBox="0 0 160 160">
+          <circle cx="80" cy="80" r="74" fill="#fff1e6" />
+          <text x="80" y="98" text-anchor="middle" font-size="64" font-weight="700" fill="#ff6a1a" font-family="Arial, sans-serif">?</text>
+        </svg>
+      </div>
+      <div class="result-text">
+        <span class="label" id="label">No choice yet</span>
+        <h2 id="title">Pick a food above</h2>
+        <p id="message">The tomato button shows fresh food. The momo container button shows spoiled food.</p>
+        <ul class="facts" id="facts">
+          <li>Fresh food looks and smells normal.</li>
+          <li>Spoiled food can smell sour or look slimy.</li>
+          <li>When you are not sure, throw it away.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
